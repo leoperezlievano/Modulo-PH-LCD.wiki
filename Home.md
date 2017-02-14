@@ -17,6 +17,8 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 #Diagrama de caja negra (concepto inicial)
 
+
+
 ##Submódulos planteados
 
 * [Cámara](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo---C%C3%A1mara)
