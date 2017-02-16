@@ -11,7 +11,7 @@ Nicolas Eduardo González Padilla Código: 25451730 Correo institucional: negonz
 
 Carlos Leonardo Pérez Liévano Código: 25451760 Correo institucional: clperezl@unal.edu.co
 
-Roberto David Sanchez Duarte Código: -------- Correo institucional: rodsanchezdu@unal.edu.co
+Roberto David Sanchez Duarte Código: 25451564 Correo institucional: rodsanchezdu@unal.edu.co
 
 Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia, somos un grupo de estudiantes que documentan el trabajo desarrollado para el curso de Electrónica digital II.
 
