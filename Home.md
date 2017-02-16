@@ -15,9 +15,9 @@ Roberto David Sanchez Duarte Código: 25451564 Correo institucional: rodsanchezd
 
 Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia, somos un grupo de estudiantes que documentan el trabajo desarrollado para el curso de Electrónica digital II.
 
-#Diagrama de caja negra (concepto inicial)
+#Prototipo
 
-
+![Prototipo del módulo](https://archive.org/download/producto_201702/producto.png)
 
 ##Submódulos planteados
 
