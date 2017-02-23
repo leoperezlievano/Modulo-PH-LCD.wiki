@@ -33,5 +33,7 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 ![Rango de Ph Según especies de pez. fuente: http://acuariored.com](http://acuariored.com/wp-content/uploads/2011/01/ph-03.png)
 
+## Diagrama de caja negra
 
+![Diagrama inicial de caja negra](https://drive.google.com/open?id=0B3vXst0ewLnBQmhMbGhEazZvcU0)
 ←Volver a la Wiki general
