@@ -1,5 +1,4 @@
-https://bitbucket.org/repo/goGz9j/images/3310969281-natural-pH-control.jpg
-
+![](https://bitbucket.org/repo/goGz9j/images/3310969281-natural-pH-control.jpg)
 
 
 ![](https://bitbucket.org/repo/goGz9j/images/1621541228-pecera%20Diana.png)
