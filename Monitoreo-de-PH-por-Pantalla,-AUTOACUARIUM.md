@@ -1,4 +1,4 @@
-![](http://fishtankadvisor.com/wp-content/uploads/2016/09/natural-pH-control.jpg)
+https://bitbucket.org/repo/goGz9j/images/3310969281-natural-pH-control.jpg
 
 
 
