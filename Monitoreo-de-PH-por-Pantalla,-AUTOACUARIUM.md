@@ -1,4 +1,4 @@
-![](https://www.google.com.co/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiK9tvL2MjSAhVCeSYKHdRDAQUQjRwIBw&url=http%3A%2F%2Ffishtankadvisor.com%2Fnatural-ph-control%2F&bvm=bv.149093890,d.eWE&psig=AFQjCNHUOGLct7VxW_6MeheK8X3yCitW0w&ust=1489123793500743) 
+![](http://fishtankadvisor.com/wp-content/uploads/2016/09/natural-pH-control.jpg)
 
 
 
