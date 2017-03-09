@@ -13,4 +13,4 @@ Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH
 Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
 
 
-![](https://bitbucket.org/repo/goGz9j/images/2090010557-flujo%20de.jpg)
+![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
