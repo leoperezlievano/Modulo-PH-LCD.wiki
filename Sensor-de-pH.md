@@ -9,7 +9,8 @@
 
 ##Diagrama de flujo del módulo sensor de pH
 
-![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/2833916809-Diagrama%20flujo%20Ph.png)
+![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/2303097533-Diagrama%20flujo%20Ph.png)
+
 
 
 
