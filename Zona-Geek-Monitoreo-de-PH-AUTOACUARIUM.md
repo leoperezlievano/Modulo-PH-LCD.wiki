@@ -1,0 +1,23 @@
+
+#Prototipo
+
+![Prototipo del módulo](https://archive.org/download/producto_201702/producto.png)
+
+##Submódulos planteados
+
+* [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo---C%C3%A1mara)
+* [Medidor continuo de pH](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Medidor-continuo-de-pH)
+* [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
+
+## Marco Teórico
+
+* **pH** = El pH o potencial de hidrogeniones se puede definir a grandes rasgos como la concentración de iones dentro de una sustancia. Los aniones (HO-) como los cationes (H+) suelen estar presentes en sustancias como el agua en el que conformas moléculas (H20); sin embargo, en una muestra de agua siempre existen iones de los dos tipos que no forman moléculas por lo que pueden afectan el estado de la solución, pudiendo llegar a formas otro tipo de moléculas como un ión hidronio (H3O+), a la concentración de iones (H+) se le llama acidez que depende de su nivel puede llegar a dotar al agua de propiedades nocivas para la salud de los seres vivos. A la hora de pensar en un proyecto como un acuario, es muy importante que el pH sea tomado en cuenta, pues juega un papel fundamental en el medio en el que un ser acuático como un pez habita. 
+
+![Rango de Ph Según especies de pez. fuente: http://acuariored.com](http://acuariored.com/wp-content/uploads/2011/01/ph-03.png)
+
+## Diagrama de caja negra
+
+![Diagrama inicial de caja negra](https://bitbucket.org/repo/K8okjo/images/2536042174-Diagrama%20inicial%20de%20caja%20negra.png)
+
+
+[←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
