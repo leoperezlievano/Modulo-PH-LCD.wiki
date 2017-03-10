@@ -1,9 +1,11 @@
 [←Volver a la página inicial](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki)
 
 # Funcionalidad
-* Actualización periódica o manual de imágenes de diagnóstico del ambiente en el acuario.
-* Sensado de PH mediante procesamiento de imagen.
-![](http://electrotekmega.com/wp-content/uploads/2015/05/Cam-Arduino_EM.jpg)
+* Actualización periódica o manual del nivel de pH al interior del acuario.
+* Sensor de PH automático con reconocimiento de color.
+* Opción de alerta predefinida por el usuario, en caso de valor critico de pH.
+
+![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/2833916809-Diagrama%20flujo%20Ph.png)
 
 
 
