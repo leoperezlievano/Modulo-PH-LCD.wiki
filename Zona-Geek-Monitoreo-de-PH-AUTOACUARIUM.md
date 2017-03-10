@@ -20,10 +20,8 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 ##Submódulos planteados
 
 * [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo---C%C3%A1mara)
-* [Electroválvula*](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Electrov%C3%A1lvula)
 * [Medidor continuo de pH](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Medidor-continuo-de-pH)
 * [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
-* [Reconocimiento de imagen*](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Reconocimiento-de-imagen)
 
 ## Marco Teórico
 
