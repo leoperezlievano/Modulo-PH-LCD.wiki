@@ -19,6 +19,7 @@ Si le interesa conocer más a fondo el producto, sus especificaciones y desarrol
 
 [Desarrollo de producto](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Zona-Geek-Monitoreo-de-PH-AUTOACUARIUM)
 
+[←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
 
 
 
