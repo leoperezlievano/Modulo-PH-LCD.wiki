@@ -1,5 +1,28 @@
 ←Volver a la Wiki general
 
+![](https://bitbucket.org/repo/goGz9j/images/3310969281-natural-pH-control.jpg)
+
+
+A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar.
+
+![](https://bitbucket.org/repo/goGz9j/images/1621541228-pecera%20Diana.png)
+
+Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil. 
+
+
+**Funcionamiento**
+
+Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
+
+
+![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
+
+
+
+
+
+
+
 # Grupo de trabajo
 
 Bienvenidos a este espacio, en el cual se mostrará el avance correspondiente al módulo de monitoreo de pH y pantalla, parte del proyecto propuesto en el curso Electrónica digital II (2016499 - 4), este módulo es desarrollado por Diana Castaño, Nicolas González, Leonardo Pérez y Roberto Sanchez.
