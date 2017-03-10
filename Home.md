@@ -37,4 +37,5 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 ![Diagrama inicial de caja negra](https://bitbucket.org/repo/K8okjo/images/2536042174-Diagrama%20inicial%20de%20caja%20negra.png)
 
+
 ←Volver a la Wiki general
