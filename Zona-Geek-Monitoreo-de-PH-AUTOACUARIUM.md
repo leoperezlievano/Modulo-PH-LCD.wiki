@@ -25,6 +25,6 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que los dos sensores tiene comunicación I^2 C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
 
-![Comunicacion](https://bitbucket.org/repo/gkbknX5/images/2300743848-1.png)
+![Comunicacion](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/2300743848-1.png?Signature=M4t0hmbmzag%2BZDrADtYrWVu7%2BQ8%3D&Expires=1489193886&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=aeHr.CrIejxIaBRXgfbH3PdbCPeSUvR6)
 
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
