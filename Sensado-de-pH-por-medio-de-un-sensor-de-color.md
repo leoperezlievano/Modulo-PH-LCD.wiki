@@ -11,7 +11,7 @@ Haciendo uso del sensor de color TCS3472 el cual va a detectar cual color tiene 
 
 ![Sensor color](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/232852692-tcs34725-800x800.jpg?Signature=kGVhlVNvqfCSnYsDyLzxiJXL07U%3D&Expires=1489196329&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=uhb29GTjhDVMAlr4tm32aybnO8hetAUb)
 
-El sensor tiene un rango de operación optimo con una corriente de 2.5 uA para el estado de reposo, y para el modo de operación necesita una corriente de 65uA. Tiene un protocolo de comunicación por I^2 C el cual nos permite recibir los datos de salida de la lectura. Los datos que se obtienen del sensor son 4, cada uno con 16 bits los cuales nos indican la intensidad del color, cada 16 bits nos indica un color de la gama en RGB, con un cuarto dato que es para el color blanco. 
+El sensor tiene un rango de operación optimo con una corriente de 2.5 uA para el estado de reposo, y para el modo de operación necesita una corriente de 65uA. Tiene un protocolo de comunicación por I²C el cual nos permite recibir los datos de salida de la lectura. Los datos que se obtienen del sensor son 4, cada uno con 16 bits los cuales nos indican la intensidad del color, cada 16 bits nos indica un color de la gama en RGB, con un cuarto dato que es para el color blanco. 
 
 ##Diagrama de flujo del módulo sensor de pH
 
