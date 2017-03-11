@@ -23,7 +23,7 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 #Protocolo de comunicación
 
-Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que los dos sensores tiene comunicación I^2 C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
+Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que los dos sensores tiene comunicación I²C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
 
 ![Comunicacion](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/3069288782-i2c.gif?Signature=8U8X9WluZvInEFemTPABbM88fVg%3D&Expires=1489194655&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=fVrtw0gRvsPtcfsSXWYQraWQ3KyKYwVI)
 
