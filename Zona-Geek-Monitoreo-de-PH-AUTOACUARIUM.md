@@ -21,4 +21,10 @@
 
 Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph por medio de un [sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo---C%C3%A1mara) ubicado en frente de una pegatina especializada en censado de ph mostrando diferentes tonalidades dependiendo el rango en el que se encuentre. Este sensor se comunicará con el módulo de comunicaciones y seguido este se comunicará con la [pantalla] (https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla), la cuál será la encargada de mostrar toda la información necesaria del proyecto para que el usuario pueda estar informado sin tener que revisar su celular.
 
+#protocolos de comunicación
+
+Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que los dos sensores tiene comunicación I^2 C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
+
+!(https://bitbucket.org/repo/gkbknX5/images/2300743848-1.png)
+
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
