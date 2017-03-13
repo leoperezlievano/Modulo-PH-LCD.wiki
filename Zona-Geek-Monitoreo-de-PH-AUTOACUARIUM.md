@@ -5,7 +5,7 @@
 
 ##Submódulos planteados
 
-* [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Detector-de-color)
+* [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensado-de-pH-por-medio-de-un-sensor-de-color)
 * [Medidor continuo de pH](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Medidor-continuo-de-pH)
 * [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
 
