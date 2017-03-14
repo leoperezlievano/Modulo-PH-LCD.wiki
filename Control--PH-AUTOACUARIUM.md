@@ -37,6 +37,6 @@ Haciendo uso de un sensor de PH de color y un sensor de color se extrae la infor
 
 Si le interesa conocer más a fondo el producto, sus especificaciones y desarrollo puede dirigirse a la siguiente página:
 
-[Desarrollo de producto](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Zona-Geek-Monitoreo-de-PH-AUTOACUARIUM)
+#[Desarrollo de producto](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Zona-Geek-Monitoreo-de-PH-AUTOACUARIUM)
 
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
