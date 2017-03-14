@@ -49,8 +49,8 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 # Submódulos planteados
 
-##* [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensor-de-pH,-usando-un-sensor-de-color)
-##* [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
+## [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensor-de-pH,-usando-un-sensor-de-color)
+## [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
 
 # Protocolo de comunicación (I²C)
 
@@ -68,7 +68,7 @@ En la siguiente imagen se puede ver el mapa de memoria a ser implementado en el 
 
 # Pantalla
 
-# Funcionalidad
+## Funcionalidad
 
 Para la visualización de las variables del AutoAcuarium se hará uso de una pantalla LCD, la cual le permitirá al usuario verificar de forma rápida y sencilla el estado en el cual se encuentra al acuario.
 
@@ -88,7 +88,7 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 Haciendo uso del sensor de color TCS3472 el cual va a detectar cual color tiene el sensor de PH, pHAlert de la empresa **Seachem  ®**, se obtiene el rango de PH en el que está la pecera,  este entregará el valor aproximado de pH en el agua, además de dar una alerta en caso de que el valor de pH se salga que unos valores preestablecidos.
 
-# Funcionalidad
+## Funcionalidad
 * Actualización periódica o manual del nivel de pH al interior del acuario.
 * Sensor de PH automático con reconocimiento de color.
 * Opción de alerta predefinida por el usuario, en caso de valor critico de pH.
@@ -97,7 +97,7 @@ Haciendo uso del sensor de color TCS3472 el cual va a detectar cual color tiene 
 
 ![Sensor color](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/232852692-tcs34725-800x800.jpg?Signature=kGVhlVNvqfCSnYsDyLzxiJXL07U%3D&Expires=1489196329&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=uhb29GTjhDVMAlr4tm32aybnO8hetAUb)
 
-# Especificaciones técnicas
+## Especificaciones técnicas
 
 El sensor tiene un rango de operación optimo con una corriente de 2.5 uA para el estado de reposo, y para el modo de operación necesita una corriente de 65uA, en los buses de comunicación. Tiene un protocolo de comunicación por I²C el cual nos permite recibir los datos de salida de la lectura. Los datos que se obtienen del sensor son 4, cada uno con 16 bits los cuales nos indican la intensidad del color, cada 16 bits nos indica un color de la gama en RGB, con un cuarto dato que es para el color blanco. 
 
@@ -107,7 +107,7 @@ El sensor tiene un rango de operación optimo con una corriente de 2.5 uA para e
 
 Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posible el continuo reporte del valor de acidez en el agua; para mayor economía se opta por la utilización de un pequeño módulo de monitoreo de pH conocido como pHAlert de la empresa **Seachem  ®** que tiene una vida útil de entre 3 a 6 meses y una sensibilidad para valores de pH entre 5.4 y 8.0, que reporta una medida con un rango de error aceptable bajo las condiciones en que será usado. 
 
-#Diagrama de flujo del módulo sensor de pH
+## Diagrama de flujo del módulo sensor de pH
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3226554534-Diagrama%20flujo%20Ph.png)
 
