@@ -16,19 +16,19 @@ Roberto David Sanchez Duarte Código: 25451564 Correo institucional: rodsanchezd
 Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia, somos un grupo de estudiantes que documentan el trabajo desarrollado para el curso de Electrónica digital II.
 
 
-##Nuestro módulo
+## Nuestro módulo
 
 A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar.
 
 ![](https://bitbucket.org/repo/goGz9j/images/1621541228-pecera%20Diana.png)
 
 
-##Ventajas
+## Ventajas
 
 Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil. 
 
 
-##**Funcionamiento**
+## **Funcionamiento**
 
 Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
 
@@ -41,7 +41,7 @@ Si le interesa conocer más a fondo el producto, sus especificaciones y desarrol
 
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
 
-#Prototipo
+# Prototipo
 
 ![Prototipo del módulo](https://archive.org/download/producto_201702/producto.png)
 
@@ -51,12 +51,12 @@ Si le interesa conocer más a fondo el producto, sus especificaciones y desarrol
 
 Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph por medio de un [sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensado-de-pH-por-medio-de-un-sensor-de-color) ubicado en frente de una pegatina especializada en censado de ph mostrando diferentes tonalidades dependiendo el rango en el que se encuentre. Este sensor se comunicará con el módulo de comunicaciones y seguido este se comunicará con la [pantalla] (https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla), la cuál será la encargada de mostrar toda la información necesaria del proyecto para que el usuario pueda estar informado sin tener que revisar su celular.
 
-#Submódulos planteados
+# Submódulos planteados
 
 ##*  [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensor-de-pH,-usando-un-sensor-de-color)
 ##*  [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
 
-#Protocolo de comunicación (I²C)
+# Protocolo de comunicación (I²C)
 
 Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que tanto el sensor de color como la pantalla tienen protocolo de comunicación I²C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
 
@@ -64,13 +64,13 @@ Se empleará un único protocolo de comunicación para los dos módulos que se r
 
 Está comunicación permite que un maestro controle a diferentes esclavos por medio de sus dos lineas de comunicación colocando en impedancia alta a los módulos mientras se comunica con un periférico.
 
-#Mapa de memoria
+# Mapa de memoria
 
 En la siguiente imagen se puede ver el mapa de memoria a ser implementado en el puente Whisbone. Los resaltados en rojo indican la dirección interna para cada uno de los submódulos, de igual forma, las resaltadas en amarillo indican registros de escritura y las resaltadas en azul registros de lectura.
 
 ![Mapa de memoria](https://bitbucket.org/repo/K8okjo/images/2807225883-mapa-memoria.png)
 
-##Pantalla
+## Pantalla
 
 [←Volver a la página inicial](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki)
 
@@ -82,11 +82,11 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 ![Pantalla que se utiliza en el modulo.](http://static.mercadoshops.com/lcd-oled-128x64-096-pulg_iZ88595977XsZ81411643XpZ3XfZ81411643-422487222-3XvZlargexIM.jpg)
 
-##Diagrama de caja negra del módulo
+## Diagrama de caja negra del módulo
 
 ![Diagrama de caja negra de la pantalla](https://bitbucket.org/repo/K8okjo/images/2527674061-Diagrama%20caja%20negra%20pantalla.png)
 
-##Diagrama de flujo del módulo
+## Diagrama de flujo del módulo
 
 ![Diagrama de flujo interno del módulo de pantalla](https://bitbucket.org/repo/K8okjo/images/187994539-Diagrama%20de%20flujo%20pantalla.png)
 
@@ -101,13 +101,13 @@ Haciendo uso del sensor de color TCS3472 el cual va a detectar cual color tiene 
 
 #Especificaciones técnicas
 
-##Sensor de color (TCS3472)
+## Sensor de color (TCS3472)
 
 ![Sensor color](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/232852692-tcs34725-800x800.jpg?Signature=kGVhlVNvqfCSnYsDyLzxiJXL07U%3D&Expires=1489196329&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=uhb29GTjhDVMAlr4tm32aybnO8hetAUb)
 
 El sensor tiene un rango de operación optimo con una corriente de 2.5 uA para el estado de reposo, y para el modo de operación necesita una corriente de 65uA. Tiene un protocolo de comunicación por I²C el cual nos permite recibir los datos de salida de la lectura. Los datos que se obtienen del sensor son 4, cada uno con 16 bits los cuales nos indican la intensidad del color, cada 16 bits nos indica un color de la gama en RGB, con un cuarto dato que es para el color blanco. 
 
-##Medidor continuo de pH (pHAlert)
+## Medidor continuo de pH (pHAlert)
 
 ![Medidor continuo de pH](http://www.tiendanimal.es/images/descimages/pH_alert_abierto.jpg)
 
@@ -118,7 +118,7 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3226554534-Diagrama%20flujo%20Ph.png)
 
-##¿Qué es el pH?
+## ¿Qué es el pH?
 
 El pH o potencial de hidrogeniones se puede definir a grandes rasgos como la concentración de iones dentro de una sustancia. Los aniones (HO-) como los cationes (H+) suelen estar presentes en sustancias como el agua en el que conformas moléculas (H20); sin embargo, en una muestra de agua siempre existen iones de los dos tipos que no forman moléculas por lo que pueden afectan el estado de la solución, pudiendo llegar a formas otro tipo de moléculas como un ión hidronio (H3O+), a la concentración de iones (H+) se le llama acidez que depende de su nivel puede llegar a dotar al agua de propiedades nocivas para la salud de los seres vivos. A la hora de pensar en un proyecto como un acuario, es muy importante que el pH sea tomado en cuenta, pues juega un papel fundamental en el medio en el que un ser acuático como un pez habita. 
 
