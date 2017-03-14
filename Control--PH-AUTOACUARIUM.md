@@ -22,6 +22,9 @@ A simple vista no se puede tener certeza de si el  medio en el que viven nuestro
 
 ![](https://bitbucket.org/repo/goGz9j/images/1621541228-pecera%20Diana.png)
 
+
+##Ventajas
+
 Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil. 
 
 
