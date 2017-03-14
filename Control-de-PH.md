@@ -21,8 +21,7 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar.
 
-https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/3943759779-Prototipo.png?Signature=ZU7QfmhdqhDXf%2F5iL7Yqv9X1HJs%3D&Expires=1489536818&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=_LIpF6oJBC8ubL.CblF7T3KLTrI8AP9y
-
+![](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/3943759779-Prototipo.png?Signature=ZU7QfmhdqhDXf%2F5iL7Yqv9X1HJs%3D&Expires=1489536818&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=_LIpF6oJBC8ubL.CblF7T3KLTrI8AP9y)
 
 ## Ventajas
 
