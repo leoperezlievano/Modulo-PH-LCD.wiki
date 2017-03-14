@@ -12,7 +12,7 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 #Submódulos planteados
 
-##*  [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensado-de-pH-por-medio-de-un-sensor-de-color)
+##*  [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensor-de-pH,-usando-un-sensor-de-color)
 ##*  [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
 
 #Protocolo de comunicación (I²C)
