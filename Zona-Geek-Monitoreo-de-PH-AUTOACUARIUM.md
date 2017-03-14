@@ -23,4 +23,10 @@ Se empleará un único protocolo de comunicación para los dos módulos que se r
 
 Está comunicación permite que un maestro controle a diferentes esclavos por medio de sus dos lineas de comunicación colocando en impedancia alta a los módulos mientras se comunica con un periférico.
 
+#Mapa de memoria
+
+En la siguiente imagen se puede ver el mapa de memoria a ser implementado en el puente Whisbone. Los resaltados en rojo indican la dirección interna para cada uno de los submódulos, de igual forma, las resaltadas en amarillo indican registros de escritura y las resaltadas en azul registros de lectura.
+
+![Mapa de memoria](https://bitbucket.org/repo/K8okjo/images/2807225883-mapa-memoria.png)
+
 [←Volver a la presentación del prototipo](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Control--PH-AUTOACUARIUM)
