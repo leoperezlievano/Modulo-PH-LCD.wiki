@@ -28,7 +28,7 @@ A simple vista no se puede tener certeza de si el  medio en el que viven nuestro
 Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil. 
 
 
-**Funcionamiento**
+##**Funcionamiento**
 
 Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
 
