@@ -78,7 +78,7 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 ## Diagrama de caja negra del módulo
 
-![Diagrama de caja negra de la pantalla](https://bitbucket.org/repo/K8okjo/images/2527674061-Diagrama%20caja%20negra%20pantalla.png)
+![Diagrama de caja negra de la pantalla](https://bitbucket.org/repo/K8okjo/images/1631752518-Diagrama%20caja%20negra%20pantalla.png)
 
 ## Diagrama de flujo del módulo
 
