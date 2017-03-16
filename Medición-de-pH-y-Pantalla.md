@@ -84,14 +84,14 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 # Sensor de PH por medio de sensor de color
 
-Haciendo uso del sensor de color TCS3472 el cual va a detectar cual color tiene el sensor de PH, pHAlert de la empresa **Seachem  ®**, se obtiene el rango de PH en el que está la pecera,  este entregará el valor aproximado de pH en el agua, además de dar una alerta en caso de que el valor de pH se salga que unos valores preestablecidos.
+Haciendo uso del sensor de color APDS-9960 el cual va a detectar cual color tiene el sensor de PH, pHAlert de la empresa **Seachem  ®**, se obtiene el rango de PH en el que está la pecera,  este entregará el valor aproximado de pH en el agua, además de dar una alerta en caso de que el valor de pH se salga que unos valores preestablecidos.
 
 ## Funcionalidad
 * Actualización periódica o manual del nivel de pH al interior del acuario.
 * Sensor de PH automático con reconocimiento de color.
 * Opción de alerta predefinida por el usuario, en caso de valor critico de pH.
 
-## Sensor de color (TCS3472)
+## Sensor de color (APDS-9960)
 
 # Especificaciones técnicas
 
