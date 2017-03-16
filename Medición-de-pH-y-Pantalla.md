@@ -105,6 +105,6 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ## Diagrama de flujo del módulo sensor de pH
 
-![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3226554534-Diagrama%20flujo%20Ph.png)
+![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3756210373-Diagrama%20flujo%20Ph.png)
 
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
