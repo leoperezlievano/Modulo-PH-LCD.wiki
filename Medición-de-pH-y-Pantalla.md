@@ -103,6 +103,10 @@ El sensor tiene un rango de operación óptimo con una corriente de 2.5 uA para 
 
 Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posible el continuo reporte del valor de acidez en el agua; para mayor economía se opta por la utilización de un pequeño módulo de monitoreo de pH conocido como pHAlert de la empresa **Seachem  ®** que tiene una vida útil de entre 3 a 6 meses y una sensibilidad para valores de pH entre 5.4 y 8.0, que reporta una medida con un rango de error aceptable bajo las condiciones en que será usado. 
 
+## Diagrama de caja módulo de sensor pH
+
+![cajar pH.jpg](https://bitbucket.org/repo/K8okjo/images/3403176740-cajar%20pH.jpg)
+
 ## Diagrama de flujo del módulo sensor de pH
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3756210373-Diagrama%20flujo%20Ph.png)
