@@ -38,6 +38,13 @@ El pH o potencial de hidrogeniones se puede definir a grandes rasgos como la con
 Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
 
 
+##**Diagramas de flujo general y caja negra**
+
+![](https://bitbucket.org/repo/goGz9j/images/3105538170-Diagrama%20de%20caja%20negra.png)
+![](https://bitbucket.org/repo/goGz9j/images/1445679322-Diagrama%20de%20flujo%20general.png)
+
+
+
 ![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
 
 
