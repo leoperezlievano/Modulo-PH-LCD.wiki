@@ -21,7 +21,7 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar.
 
-![](https://bitbucket-assetroot.s3.amazonaws.com/repository/gkbknX5/3943759779-Prototipo.png?Signature=ZU7QfmhdqhDXf%2F5iL7Yqv9X1HJs%3D&Expires=1489536818&AWSAccessKeyId=AKIAIVFPT2YJYYZY3H4A&versionId=_LIpF6oJBC8ubL.CblF7T3KLTrI8AP9y)
+![](https://bitbucket.org/repo/gkbknX5/images/3943759779-Prototipo.png)
 
 ## Ventajas
 
@@ -38,13 +38,15 @@ El pH o potencial de hidrogeniones se puede definir a grandes rasgos como la con
 Haciendo uso de un sensor de PH de color y un sensor de color se extrae la información y se envía al usuario y la pantalla del acuario, para tenerla en todo momento y usarla principalmente en caso de estar lejos del acuario. 
 
 
-##**Diagramas de flujo general y caja negra**
+
 
 
 
 
 
 ![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
+
+## **Diagramas de flujo general y caja negra**
 ![](https://bitbucket.org/repo/goGz9j/images/3105538170-Diagrama%20de%20caja%20negra.png)
 ![](https://bitbucket.org/repo/goGz9j/images/1445679322-Diagrama%20de%20flujo%20general.png)
 
