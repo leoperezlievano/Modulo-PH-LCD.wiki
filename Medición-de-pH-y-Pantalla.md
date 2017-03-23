@@ -40,12 +40,13 @@ Haciendo uso de un sensor de PH de color y un sensor de color se extrae la infor
 
 ##**Diagramas de flujo general y caja negra**
 
-![](https://bitbucket.org/repo/goGz9j/images/3105538170-Diagrama%20de%20caja%20negra.png)
-![](https://bitbucket.org/repo/goGz9j/images/1445679322-Diagrama%20de%20flujo%20general.png)
+
 
 
 
 ![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
+![](https://bitbucket.org/repo/goGz9j/images/3105538170-Diagrama%20de%20caja%20negra.png)
+![](https://bitbucket.org/repo/goGz9j/images/1445679322-Diagrama%20de%20flujo%20general.png)
 
 
 # Diagrama de caja negra
