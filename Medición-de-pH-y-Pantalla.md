@@ -125,4 +125,8 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3756210373-Diagrama%20flujo%20Ph.png)
 
+## Diagrama de conexión del bus Wishbone al periferico i²C
+
+![](https://bitbucket.org/repo/gkbknX5/images/996342933-Diagrama%20wishbone%20i2c.png)
+
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
