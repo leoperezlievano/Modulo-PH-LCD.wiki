@@ -92,7 +92,8 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 ![Caja entradas pantalla](https://mail.google.com/mail/u/1/?ui=2&ik=ed725b1315&view=fimg&th=15af94573ca732b7&attid=0.1&disp=inline&realattid=f_j0lk5h970&safe=1&attbid=ANGjdJ_RfK-vfOwMRnDlzsh4lPhrVnoZeG05bR5uo4bh3NeJEDGnEp51NpIFKXu1qzqsrtCHoL829YKtSVNTKRAhnjiyDLmFxgHtK0lDNMWO8nAGz-mH9DVPrcD9lag&ats=1490240766987&rm=15af94573ca732b7&zw&sz=w1366-h638)
 
-## Diagrama de Flujo Pantalla
+## Diagrama general Pantalla
+
 ![Diagrama_pantalla.jpg](https://bitbucket.org/repo/K8okjo/images/3947653646-Diagrama_pantalla.jpg)
 
 ## Diagrama de flujo del módulo
