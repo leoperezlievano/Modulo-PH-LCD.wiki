@@ -129,6 +129,8 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3756210373-Diagrama%20flujo%20Ph.png)
 
+
+
 ## Diagrama del periférico i²C bus Wishbone 
 
 ![](https://bitbucket.org/repo/gkbknX5/images/996342933-Diagrama%20wishbone%20i2c.png)
@@ -136,6 +138,9 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 ## Diagrama del periférico PH bus Wishbone
 
 ![](https://bitbucket.org/repo/gkbknX5/images/3056496467-17668724_10213283926232320_1328570314_o.jpg)
+
+# Diagrama de flujo de las funciones del SOC SENSOR PH
+https://bitbucket.org/repo/goGz9j/images/714720103-Diagrama_de_Flujo_Sensor_de_color.png
 
 ## Diagrama del periférico Pantalla bus Wishbone  
 
