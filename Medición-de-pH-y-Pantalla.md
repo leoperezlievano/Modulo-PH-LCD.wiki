@@ -100,6 +100,9 @@ Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, e
 
 ![Diagrama de flujo interno del módulo de pantalla](https://bitbucket.org/repo/K8okjo/images/187994539-Diagrama%20de%20flujo%20pantalla.png)
 
+## Pantalla funcionando![](https://bitbucket.org/repo/goGz9j/images/1220720284-pantalla.gif)
+
+
 # Sensor de PH por medio de sensor de color
 
 Haciendo uso del sensor de color APDS-9960 el cual va a detectar cual color tiene el sensor de PH, pHAlert de la empresa **Seachem  ®**, se obtiene el rango de PH en el que está la pecera,  este entregará el valor aproximado de pH en el agua, además de dar una alerta en caso de que el valor de pH se salga que unos valores preestablecidos.
