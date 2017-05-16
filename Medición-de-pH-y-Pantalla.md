@@ -140,7 +140,7 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 ![](https://bitbucket.org/repo/gkbknX5/images/3056496467-17668724_10213283926232320_1328570314_o.jpg)
 
 # Diagrama de flujo de las funciones del SOC SENSOR PH
-![](https://bitbucket.org/repo/goGz9j/images/494390671-Screenshot_1.jpg)
+
 
 ![Screenshot_1.jpg](https://bitbucket.org/repo/goGz9j/images/494390671-Screenshot_1.jpg)
 ## Diagrama del periférico Pantalla bus Wishbone  
