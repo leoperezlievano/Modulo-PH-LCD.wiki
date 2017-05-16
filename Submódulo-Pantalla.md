@@ -1,6 +1,6 @@
 ## Memoria ROM:
 
-Se instanció una memoria ROM, que guarda los caracteres que se van pintar en la pantalla como mapas de bits de 6x8.
+Se instanció una memoria ROM de 1Kbyte x 8 bits , que guarda los caracteres que se van pintar en la pantalla como mapas de bits de 6x8.
 
 
 ## Diagrama Periférico Fuente
