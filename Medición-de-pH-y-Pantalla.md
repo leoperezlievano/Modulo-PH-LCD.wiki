@@ -25,7 +25,7 @@ A simple vista no se puede tener certeza de si el  medio en el que viven nuestro
 
 ## Ventajas
 
-Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil, graciasa la implementación del módulo de [comunicaciones](https://github.com/chacal1231/autoquarium/wiki)
+Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil, graciasa la implementación del módulo de [comunicaciones.](https://github.com/chacal1231/autoquarium/wiki)
 
 ## ¿Qué es el pH?
 
