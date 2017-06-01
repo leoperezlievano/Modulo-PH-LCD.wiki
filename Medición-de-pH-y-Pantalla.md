@@ -19,7 +19,7 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 
 ## Nuestro módulo
 
-A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar.
+A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar. La ubicación del sensor va a ser cómoda para los peces y para el acuario sin dañar la estética ni el medio e el que se encuetnran; es necesario qu el acuario se encuentre sobre una base con gabinetes para poder guardar en ellos el correspondiente sistema para procesar la indormación; de igua manera se encontrará una pantalla en las compuertas para poder acceder a la información y a las configuraciones desde ella.
 
 ![](https://bitbucket.org/repo/gkbknX5/images/3943759779-Prototipo.png)
 
