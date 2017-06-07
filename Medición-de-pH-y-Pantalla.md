@@ -139,4 +139,8 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 # Procesador LM32
 
+Para el desarrollo del proyecto se hizo uso de un procesador LM32, sobre el que se implementaron diversas funciones en lenguaje C con tal de procesar lo datos arrojados por los módulos hardware del proyecto.
+
+
+
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
