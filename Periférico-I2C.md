@@ -1,10 +1,10 @@
 ## Diagrama de Caja, del periférico I²C
 
+![Caja i2c.jpg](https://bitbucket.org/repo/da6nGnx/images/2995213554-Caja%20i2c.jpg)
+
 ## Diagrama del periférico i²C bus Wishbone 
 
 ![Whisbone periférico I2C](https://bitbucket.org/repo/K8okjo/images/543207603-Diagrama-wishbone-i2c.png)
-
-![Caja i2c.jpg](https://bitbucket.org/repo/da6nGnx/images/2995213554-Caja%20i2c.jpg)
 
 ## Protocolo de comunicación (I²C)
 
