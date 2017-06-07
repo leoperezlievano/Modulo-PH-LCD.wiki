@@ -1,6 +1,7 @@
 
 ## Diagrama del periférico i²C bus Wishbone 
 
+![Whisbone periférico I2C](https://bitbucket.org/repo/K8okjo/images/543207603-Diagrama-wishbone-i2c.png)
 
 ## Protocolo de comunicación (I²C)
 
