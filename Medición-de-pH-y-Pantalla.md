@@ -137,4 +137,6 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![](https://bitbucket.org/repo/gkbknX5/images/3641367999-Diagrama%20wishbone%20pantalla.png)
 
+# Procesador LM32
+
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
