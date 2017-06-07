@@ -10,3 +10,10 @@ Se empleará un único protocolo de comunicación para los dos módulos que se r
 ![Comunicacion](https://bitbucket.org/repo/gkbknX5/images/3069288782-i2c.gif)
 
 Está comunicación permite que un maestro controle a diferentes esclavos por medio de sus dos lineas de comunicación colocando en impedancia alta a los módulos mientras se comunica con un periférico.
+
+## Simulaciones
+A continuación se presenta una simulación de una rutina de lectura/escritura del módulo I2C implementado.
+
+![I2c_1.png](https://bitbucket.org/repo/da6nGnx/images/1005588608-I2c_1.png)
+
+![I2c_2.png](https://bitbucket.org/repo/da6nGnx/images/2279180056-I2c_2.png)
