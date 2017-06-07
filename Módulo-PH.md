@@ -30,3 +30,7 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 # Diagrama de flujo de las funciones del SOC SENSOR PH
 
 ![Screenshot_1.jpg](https://bitbucket.org/repo/goGz9j/images/494390671-Screenshot_1.jpg)
+
+# Simulaciones
+
+![Simulación fuente](https://bitbucket.org/repo/da6nGnx/images/4122375784-Captura%20de%20pantalla%20de%202017-06-07%2014:31:38.png)
