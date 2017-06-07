@@ -6,11 +6,6 @@ Para la visualización de las variables del AutoAcuarium se hará uso de una pan
 
 Se usará una pantalla LCD SSD-1306 de 0,96" y resolución de 128x64 píxeles, esta tiene una interfaz I²C la cual permite un fácil manejo y versatilidad debido a que diferentes módulos hacen uso de este protocolo de comunicación. Para el funcionamiento correcto de la pantalla, es necesario usar una alimentación de 7V a 15V con una corriente máxima de salida de 100uA y una corriente máxima de entrada de 15mA. A pesar de ser un pantalla con ua resolución de 128x64 tiene un modo especial de escritura, se tiene la escritura de las 128 columnas sin embargo las 64 filas se llenan de 8 bits en 8 bit, lo cual seria equivalente a decir que consta de 8 filas de bytes. Es necesario emplear una memoria RAM interna para poder modificar los valores de la pantalla se forma secuencial y por bits.
 
-## Diagrama de caja módulo pantalla
-
-![Caja entradas pantalla](https://mail.google.com/mail/u/1/?ui=2&ik=ed725b1315&view=fimg&th=15af94573ca732b7&attid=0.1&disp=inline&realattid=f_j0lk5h970&safe=1&attbid=ANGjdJ_RfK-vfOwMRnDlzsh4lPhrVnoZeG05bR5uo4bh3NeJEDGnEp51NpIFKXu1qzqsrtCHoL829YKtSVNTKRAhnjiyDLmFxgHtK0lDNMWO8nAGz-mH9DVPrcD9lag&ats=1490240766987&rm=15af94573ca732b7&zw&sz=w1366-h638)
-
-
 ## Diagrama de Flujo Pantalla
 Además de la memoria ROM, se hace uso de un periférico I2C para enviar los datos hacia la pantalla. Se hace uso de los comandos especificados para lograr decodificar y enviar las ordenes al módulo SSD1306.
 La pantalla SSD1306, posee una memoria RAM interna de 128x64 posiciones que corresponden a un bit o punto que puede estar en estado ALTO (encendido) o BAJO (apagado).
