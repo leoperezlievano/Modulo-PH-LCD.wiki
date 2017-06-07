@@ -106,12 +106,6 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 
 ![Screenshot_1.jpg](https://bitbucket.org/repo/goGz9j/images/494390671-Screenshot_1.jpg)
-## Diagrama del periférico Pantalla bus Wishbone  
-
-![](https://bitbucket.org/repo/gkbknX5/images/3641367999-Diagrama%20wishbone%20pantalla.png)
-
-
-
 
 
 [←Volver a la Wiki general](https://bitbucket.org/lookingyou/autoquarium/wiki/Home)
