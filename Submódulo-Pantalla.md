@@ -21,18 +21,15 @@ Además de la memoria ROM, se hace uso de un periférico I2C para enviar los dat
 La pantalla SSD1306, posee una memoria RAM interna de 128x64 posiciones que corresponden a un bit o punto que puede estar en estado ALTO (encendido) o BAJO (apagado).
 ![flujo_pantalla.jpg](https://bitbucket.org/repo/K8okjo/images/892917092-flujo_pantalla.jpg)
 
-
-## Diagrama Periférico Fuente
-Para lograr una escritura en la pantalla OLED SSD1306, se instanció una memoria ROM de 1Kbyte x 8 bits, que guarda los caracteres que se van pintar en la pantalla como mapas de bits de 6x8 como un periférico del procesador LM32.
-![Diagrama-wishbone-fuente.jpg](https://bitbucket.org/repo/K8okjo/images/551860335-Diagrama-wishbone-fuente.jpg)
-
-
 ## Diagrama de flujo del módulo
 
 ![Diagrama de flujo interno del módulo de pantalla](https://bitbucket.org/repo/K8okjo/images/187994539-Diagrama%20de%20flujo%20pantalla.png)
 
 ## Pantalla funcionando![](https://bitbucket.org/repo/goGz9j/images/1220720284-pantalla.gif)
 
+## Diagrama Periférico Fuente
+Para lograr una escritura en la pantalla OLED SSD1306, se instanció una memoria ROM de 1Kbyte x 8 bits, que guarda los caracteres que se van pintar en la pantalla como mapas de bits de 6x8 como un periférico del procesador LM32.
+![Diagrama-wishbone-fuente.jpg](https://bitbucket.org/repo/K8okjo/images/551860335-Diagrama-wishbone-fuente.jpg)
 
 ## Funciones software
 Se implementaron varias funciones en el procesador LM32 para lograr leer los datos arrojados por los módulos hardware del proyecto y traducir los valores en data capaz de ser pintada en en la pantalla haciendo uso del módulo "Memoria ROM"; las principales funciones que permiten el funcionamiento del módulo "PANTALLA" están descritas a continuación:
