@@ -9,7 +9,10 @@ Para lograr una escritura en la pantalla OLED SSD1306, se instanció una memoria
 ![Diagrama-wishbone-fuente.jpg](https://bitbucket.org/repo/K8okjo/images/551860335-Diagrama-wishbone-fuente.jpg)
 
 ## Funciones software
-Se implementaron varias funciones en el procesador LM32 para lograr leer los datos arrojados por los módulos hardware del proyecto y traducir los valores en data capaz de ser pintada en en la pantalla haciendo uso del módulo "Memoria ROM".
+Se implementaron varias funciones en el procesador LM32 para lograr leer los datos arrojados por los módulos hardware del proyecto y traducir los valores en data capaz de ser pintada en en la pantalla haciendo uso del módulo "Memoria ROM"; las principales funciones que permiten el funcionamiento del módulo "PANTALLA" están descritas a continuación:
 
 * **print_char:** Función capaz de recibir un caracter de 8 bits, y traducir dicho caracter en su dirección correspondiente dentro de la memoria ROM implementada.
 * **print_cadena_ascii:** Recibe una cadena de caracteres de tipo char, toma cada caracter y con ayuda de la función print_char, pinta cada uno de los caracteres de la cadena en la pantalla SSD1306.
+* **print_entero_ascii:** Recibe un número entero, y retorna una dirección de la memoria ROM correspondiente a cada dígito del número en cuestión.
+
+Aunque dentro del archivo "soc-hw.h" y "soc-hw.c" se encuentran instanciadas muchas más funciones, todas dependen las funciones anteriormente descritas.
