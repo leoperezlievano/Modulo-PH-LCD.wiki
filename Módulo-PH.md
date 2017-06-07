@@ -33,4 +33,6 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 # Simulaciones
 
+A continuación se presenta la smiluación hecha en GTKwave, del periférico Wishbone de memoria ROM con las señales correspondientes.
+
 ![Simulación fuente](https://bitbucket.org/repo/da6nGnx/images/4122375784-Captura%20de%20pantalla%20de%202017-06-07%2014:31:38.png)
