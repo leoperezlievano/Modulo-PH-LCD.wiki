@@ -1,3 +1,7 @@
+## Diagrama de flujo, periférico I²C
+
+![Diagrama_i2c.png](https://bitbucket.org/repo/K8okjo/images/871024902-Diagrama_i2c.png)
+
 ## Diagrama de Caja, del periférico I²C
 
 ![Caja i2c.jpg](https://bitbucket.org/repo/da6nGnx/images/2995213554-Caja%20i2c.jpg)
