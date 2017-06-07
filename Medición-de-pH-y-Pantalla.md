@@ -137,9 +137,7 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![](https://bitbucket.org/repo/gkbknX5/images/3641367999-Diagrama%20wishbone%20pantalla.png)
 
-# Procesador LM32
 
-Para el desarrollo del proyecto se hizo uso de un procesador LM32, sobre el que se implementaron diversas funciones en lenguaje C con tal de procesar lo datos arrojados por los módulos hardware del proyecto.
 
 
 
