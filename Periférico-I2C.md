@@ -1,3 +1,4 @@
+## Diagrama de Caja, del periférico I²C
 
 ## Diagrama del periférico i²C bus Wishbone 
 
