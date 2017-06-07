@@ -26,9 +26,6 @@ La pantalla SSD1306, posee una memoria RAM interna de 128x64 posiciones que corr
 Para lograr una escritura en la pantalla OLED SSD1306, se instanció una memoria ROM de 1Kbyte x 8 bits, que guarda los caracteres que se van pintar en la pantalla como mapas de bits de 6x8 como un periférico del procesador LM32.
 ![Diagrama-wishbone-fuente.jpg](https://bitbucket.org/repo/K8okjo/images/551860335-Diagrama-wishbone-fuente.jpg)
 
-## Diagrama general Pantalla
-
-![Diagrama_pantalla.jpg](https://bitbucket.org/repo/K8okjo/images/3947653646-Diagrama_pantalla.jpg)
 
 ## Diagrama de flujo del módulo
 
