@@ -59,16 +59,8 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 # Submódulos planteados
 
-## [Sensor de color](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Sensor-de-pH,-usando-un-sensor-de-color)
 ## [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
-
-# Protocolo de comunicación (I²C)
-
-Se empleará un único protocolo de comunicación para los dos módulos que se realizarán gracias a que tanto el sensor de color como la pantalla tienen protocolo de comunicación I²C. El protocolo tiene una comunicación que se basa en dos señales una señal de reloj y una señal de datos,  en la imagen podemos ver las dos señales y las dos condiciones para que la comunicación funcione, La condición de inicio y de parada.
-
-![Comunicacion](https://bitbucket.org/repo/gkbknX5/images/3069288782-i2c.gif)
-
-Está comunicación permite que un maestro controle a diferentes esclavos por medio de sus dos lineas de comunicación colocando en impedancia alta a los módulos mientras se comunica con un periférico.
+## [I²C](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Perif%C3%A9rico-I2C)
 
 # Mapa de memoria
 
@@ -132,11 +124,6 @@ Gracias al sensor de color y a un algoritmo de reconocimiento de imagen, es posi
 
 ![Diagrama flujo Ph.png](https://bitbucket.org/repo/K8okjo/images/3756210373-Diagrama%20flujo%20Ph.png)
 
-
-
-## Diagrama del periférico i²C bus Wishbone 
-
-![](https://bitbucket.org/repo/gkbknX5/images/996342933-Diagrama%20wishbone%20i2c.png)
 
 ## Diagrama del periférico PH bus Wishbone
 
