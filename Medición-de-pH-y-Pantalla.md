@@ -61,6 +61,7 @@ Como lo muestra el diagrama el funcionamiento básico consiste en censar el ph p
 
 ## [Pantalla LCD](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Subm%C3%B3dulo-Pantalla)
 ## [I²C](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/Perif%C3%A9rico-I2C)
+## [PH](https://github.com/leoperezlievano/Modulo-PH-LCD/wiki/M%C3%B3dulo-PH)
 
 # Mapa de memoria
 
