@@ -20,12 +20,10 @@ Se aclara que esta NO es una web oficial de la Universidad Nacional de Colombia,
 ## Nuestro módulo
 
 A simple vista no se puede tener certeza de si el  medio en el que viven nuestros peces es el idóneo, o si está a punto de convertirse en un lugar peligroso, por eso el cuidado de los peces debe ser una tarea que pueda ser monitoreada en cualquier momento, ejemplo desde el celular. Para ello se pasa de un sensor que depende de la capacidad visual del usuario y de estar en frente del acuario, a poder obtener esta información en cualquier momento en cualquier lugar. La ubicación del sensor va a ser cómoda para los peces y para el acuario sin dañar la estética ni el medio e el que se encuetnran; es necesario qu el acuario se encuentre sobre una base con gabinetes para poder guardar en ellos el correspondiente sistema para procesar la indormación; de igua manera se encontrará una pantalla en las compuertas para poder acceder a la información y a las configuraciones desde ella.
+iones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil, graciasa la implementación del módulo de [comunicaciones.](https://github.com/chacal1231/autoquarium/wiki)
 
-![](https://bitbucket.org/repo/gkbknX5/images/3943759779-Prototipo.png)
 
-## Ventajas
-
-Nuestro AUTOACUARIUM tiene la posibilidad de hacer mediciones periódicas del PH del agua de la pecera, mostrarlo en la pantalla propia del acuario y también enviar la información a su dispositivo móvil, graciasa la implementación del módulo de [comunicaciones.](https://github.com/chacal1231/autoquarium/wiki)
+![](https://bitbucket.org/repo/gkbknX5/images/2246100752-Prototipo.png)
 
 ## ¿Qué es el pH?
 
