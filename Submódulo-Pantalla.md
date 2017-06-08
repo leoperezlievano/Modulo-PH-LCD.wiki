@@ -21,7 +21,7 @@ La pantalla SSD1306, posee una memoria RAM interna de 128x64 posiciones que corr
 
 ![diag_fuente.jpg](https://bitbucket.org/repo/da6nGnx/images/2292626158-diag_fuente.jpg)
 
-El módulo de pantalla en desarrollo de hardware consta únicamente de una ROM, como lo indica el diagrama de caja. En la ROM se encuentran los diferentes caracteres a ser pintados en pantalla, cada carácter consta de 6x8 bits para poder formar las letras como lo muestra la siguiente imagen, con la letra A. La ROM nos permite tener direccionados cada uno de los caracteres, de forma que por medio del software únicamente se manda la dirección del carácter que se quiere pintar en pantalla y el modulo devuelve los seis valores correspondientes a la letra a escribir (no son ocho, pues las letras se encuentran acostadas, para aprovechar el tamaño de la ROM de 1024x8).
+El módulo de fuente en cuanto a desarrollo de hardware consta únicamente de una ROM, como lo indica el diagrama de caja. En la ROM se encuentran los diferentes caracteres a ser pintados en pantalla, cada carácter consta de 6x8 bits para poder formar las letras como lo muestra la siguiente imagen, con la letra A. La ROM nos permite tener direccionados cada uno de los caracteres, de forma que por medio del software únicamente se manda la dirección del carácter que se quiere pintar en pantalla y el modulo devuelve los seis valores correspondientes a la letra a escribir (no son ocho, pues las letras se encuentran acostadas, para aprovechar el tamaño de la ROM de 1024x8).
 
 ![](https://bitbucket.org/repo/gkbknX5/images/1508245414-letra%20A.png)
 
