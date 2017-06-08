@@ -48,6 +48,12 @@ Haciendo uso de un sensor de PH de color y un sensor de color se extrae la infor
 ![](https://bitbucket.org/repo/goGz9j/images/3105538170-Diagrama%20de%20caja%20negra.png)
 ![](https://bitbucket.org/repo/goGz9j/images/1445679322-Diagrama%20de%20flujo%20general.png)
 
+#Modelo 3D
+![](https://bitbucket.org/repo/gkbknX5/images/4077451029-Collage%202017-06-07%2022_02_44.jpg)
+
+Se realizó un prototipo 3D para implementar dentro del acuario, donde se pretende dejar el sensor de color y la pantalla juntos, sin embargo por comodidad la pantalla se puede sacar del módulo y simplemente quedaría el sensor de color. De la estructura sobresale el sensor (únicamente el receptor de luz) y los dos LEDs para poder iluminar la papeleta del medidor de [pH Alert®](http://www.seachem.com/ph-alert.php).
+
+![](https://bitbucket.org/repo/gkbknX5/images/2587284329-modelo3D3.png)
 
 # Diagrama de caja negra
 
