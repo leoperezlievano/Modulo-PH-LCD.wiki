@@ -44,12 +44,14 @@ Haciendo uso de un sensor de PH de color y un sensor de color se extrae la infor
 
 ![](https://bitbucket.org/repo/goGz9j/images/1652295991-flujo%20de.jpg)
 
+## Escala PH sensor Seachem
+![](https://bitbucket.org/repo/goGz9j/images/2174940678-phacme.png)
+
+
 ## Demostración de funcionamiento
 ![](http://fotos.subefotos.com/a19fa1c9fd65a994a934c5dfbaafe36fo.gif)
 ## Demostración de funcionamiento zoom
 
-##Escala PH sensor Seachem
-![](https://bitbucket.org/repo/goGz9j/images/2174940678-phacme.png)
 
 ![](https://bitbucket.org/repo/goGz9j/images/2955876402-pruebagif1.gif)
 
