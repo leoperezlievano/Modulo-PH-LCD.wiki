@@ -1,5 +1,7 @@
 # Pantalla
 
+![](https://bitbucket.org/repo/goGz9j/images/1220720284-pantalla.gif)
+
 ## Funcionalidad
 
 Para la visualización de las variables del AutoAcuarium se hará uso de una pantalla LCD, la cual le permitirá al usuario verificar de forma rápida y sencilla el estado en el cual se encuentra al acuario.
@@ -14,8 +16,6 @@ La pantalla SSD1306, posee una memoria RAM interna de 128x64 posiciones que corr
 ## Diagrama de flujo del módulo
 
 ![Diagrama de flujo interno del módulo de pantalla](https://bitbucket.org/repo/K8okjo/images/187994539-Diagrama%20de%20flujo%20pantalla.png)
-
-## Pantalla funcionando![](https://bitbucket.org/repo/goGz9j/images/1220720284-pantalla.gif)
 
 ## Diagrama de caja, módulo ROM_fuente
 
