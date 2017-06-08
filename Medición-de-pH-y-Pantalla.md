@@ -46,7 +46,7 @@ Haciendo uso de un sensor de PH de color y un sensor de color se extrae la infor
 
 ## Demostración de funcionamiento
 ![](https://bitbucket.org/repo/goGz9j/images/2955876402-pruebagif1.gif)
-![](http://i.imgur.com/1ewi21G.gif)
+![](http://imgur.com/1ewi21G)
 
 
 
